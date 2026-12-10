@@ -1,6 +1,8 @@
-import { profile, video, selected, independent, education, community, personal } from './content.mjs'
+import { profile } from './content.mjs'
+import { getLocale } from './locale.mjs'
 import { asset, renderDetails } from './views.mjs'
 
+const { prefix, text, video, selected, independent, education, community, personal } = getLocale(document.documentElement.lang)
 const projects = new Map([...selected, independent, education, community, personal].map(project => [project.id, project]))
 const dialog = document.querySelector('#case')
 const caseMedia = document.querySelector('#case-media')
@@ -34,8 +36,11 @@ function startPreview(button, event) {
   clip.muted = true
   clip.playsInline = true
   clip.loop = true
-  clip.src = asset(button.dataset.preview, '-preview.mp4')
+  clip.src = asset(button.dataset.preview, '-preview.mp4', prefix)
   clip.addEventListener('playing', () => clip.classList.add('ready'), { once: true })
+  clip.addEventListener('error', () => {
+    if (preview === clip) stopPreview()
+  }, { once: true })
   previewOwner = button
   preview = clip
   button.prepend(clip)
@@ -90,7 +95,7 @@ function openProject(button) {
   const options = document.createElement('div')
   options.className = 'clip-options'
   options.setAttribute('role', 'group')
-  options.setAttribute('aria-label', 'Video examples')
+  options.setAttribute('aria-label', text.examples)
   const film = document.createElement('div')
   const variants = new Map()
 
@@ -104,7 +109,7 @@ function openProject(button) {
     next.controls = true
     next.playsInline = true
     next.preload = 'none'
-    next.poster = asset(id, '.webp')
+    next.poster = asset(id, '.webp', prefix)
     next.style.aspectRatio = thumbnail.getAttribute('width') + ' / ' + thumbnail.getAttribute('height')
     next.setAttribute('aria-label', clip.title)
     next.addEventListener('error', () => {
@@ -112,10 +117,10 @@ function openProject(button) {
       const message = document.createElement('p')
       message.className = 'media-message'
       message.setAttribute('role', 'status')
-      message.textContent = 'This video couldn’t load. '
+      message.textContent = text.videoError + ' '
       const retry = document.createElement('button')
       retry.className = 'button outline'
-      retry.textContent = 'Try again'
+      retry.textContent = text.retry
       retry.addEventListener('click', () => {
         selectClip(id)
         player.focus()
@@ -124,9 +129,9 @@ function openProject(button) {
       film.replaceChildren(message)
     }, { once: true })
     player = next
-    next.src = asset(id, '.mp4')
+    next.src = asset(id, '.mp4', prefix)
     film.replaceChildren(next)
-    caseCopy.innerHTML = renderDetails(project, clip)
+    caseCopy.innerHTML = renderDetails(project, clip, text)
   }
 
   for (const id of project.clips) {
@@ -155,13 +160,13 @@ document.querySelector('#copy-email').addEventListener('click', async () => {
   const status = document.querySelector('.copy-status')
   try {
     await navigator.clipboard.writeText(profile.email)
-    status.textContent = 'Email address copied.'
+    status.textContent = text.copied
   } catch {
     const range = document.createRange()
     range.selectNodeContents(document.querySelector('.email'))
     const selection = getSelection()
     selection.removeAllRanges()
     selection.addRange(range)
-    status.textContent = document.execCommand('copy') ? 'Email address copied.' : 'Email selected. Press Ctrl+C or Command+C to copy.'
+    status.textContent = document.execCommand('copy') ? text.copied : text.copyFallback
   }
 })

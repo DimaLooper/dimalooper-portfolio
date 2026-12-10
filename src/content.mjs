@@ -2,6 +2,7 @@ export const profile = {
   brand: 'DimaLooper',
   name: 'Dmitriy Borisov',
   email: 'dimalooper2004@gmail.com',
+  telegram: 'DimaLooper',
   location: 'Kaliningrad, Russia',
   linkedin: '',
   cv: '',

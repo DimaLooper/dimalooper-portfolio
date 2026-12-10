@@ -10,11 +10,16 @@
   <meta property="og:site_name" content="DimaLooper">
   <meta property="og:title" content="DimaLooper — Generative AI Creative Specialist">
   <meta property="og:description" content="The creative portfolio of DimaLooper (Dmitriy Borisov), a Generative AI Creative Specialist and video editor working across AI-powered visuals, performance marketing, and creative production.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:image" content="./media/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Frames from LEGO Studio, Morph Zoom and Dream Job">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="ru" href="./ru/">
+  <link rel="alternate" hreflang="x-default" href="./">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./src/style.css">
   <script type="module" src="./src/main.mjs"></script>
@@ -24,8 +29,12 @@
   <header class="site-header wrap">
     <a class="signature" href="#top" aria-label="DimaLooper, home">DimaLooper<span aria-hidden="true">.</span></a>
     <p class="status eyebrow"><span></span> Open to work</p>
-    <nav aria-label="Main navigation">
+    <nav class="site-nav" aria-label="Main navigation">
       <a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+    <nav class="language-switch" aria-label="Language">
+      <a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+      <a href="./ru/" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
     </nav>
   </header>
   <main id="main">
@@ -41,7 +50,7 @@
         </div>
       </div>
       <figure class="hero-visual">
-        <button type="button" class="media" data-project="lego" data-preview="hero" aria-haspopup="dialog" aria-label="View LEGO Studio"><img src="./media/hero.webp" width="1080" height="1920" alt="" fetchpriority="high"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <button type="button" class="media" data-project="lego" data-preview="hero" aria-haspopup="dialog" aria-label="Watch full video: LEGO Studio"><img src="./media/hero.webp" width="1080" height="1920" alt="" fetchpriority="high"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button>
         <figcaption><span class="eyebrow">Featured work</span><span>LEGO Studio · Glam AI</span></figcaption>
       </figure>
     </section>
@@ -51,23 +60,23 @@
         <p>Advertising creatives, generative workflows, and product demos from three years at Glam AI.</p>
       </div>
       <div class="work-grid spotlight"><article class="work-item featured">
-    <button type="button" class="media" data-project="lego" data-preview="lego" aria-haspopup="dialog" aria-label="View LEGO Studio"><img src="./media/lego.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+    <button type="button" class="media" data-project="lego" data-preview="lego" aria-haspopup="dialog" aria-label="Watch full video: LEGO Studio"><img src="./media/lego.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button>
     <div class="work-label"><div><h3>LEGO Studio</h3><p>Generative AI / Cinematic Visuals</p></div><span class="eyebrow">2026</span></div>
   </article><article class="work-item featured">
-    <button type="button" class="media" data-project="morph" data-preview="morph" aria-haspopup="dialog" aria-label="View Morph Zoom"><img src="./media/morph.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+    <button type="button" class="media" data-project="morph" data-preview="morph" aria-haspopup="dialog" aria-label="Watch full video: Morph Zoom"><img src="./media/morph.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button>
     <div class="work-label"><div><h3>Morph Zoom</h3><p>AI Product Cinematography</p></div><span class="eyebrow">2026</span></div>
   </article><article class="work-item featured">
-    <button type="button" class="media" data-project="dream" data-preview="dream" aria-haspopup="dialog" aria-label="View Dream Job"><img src="./media/dream.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+    <button type="button" class="media" data-project="dream" data-preview="dream" aria-haspopup="dialog" aria-label="Watch full video: Dream Job"><img src="./media/dream.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button>
     <div class="work-label"><div><h3>Dream Job</h3><p>Generative AI / Visual Storytelling</p></div><span class="eyebrow">2026</span></div>
   </article></div>
       <div class="work-grid secondary"><article class="work-item ">
-    <button type="button" class="media" data-project="chat" data-preview="gym" aria-haspopup="dialog" aria-label="View AI Chat Experience"><img src="./media/gym.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+    <button type="button" class="media" data-project="chat" data-preview="gym" aria-haspopup="dialog" aria-label="Watch full video: AI Chat Experience"><img src="./media/gym.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button>
     <div class="work-label"><div><h3>AI Chat Experience</h3><p>Product Demo / Generative AI</p></div><span class="eyebrow">2026</span></div>
   </article><article class="work-item ">
-    <button type="button" class="media" data-project="mj" data-preview="polaroid" aria-haspopup="dialog" aria-label="View Michael Jackson"><img src="./media/polaroid.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+    <button type="button" class="media" data-project="mj" data-preview="polaroid" aria-haspopup="dialog" aria-label="Watch full video: Michael Jackson"><img src="./media/polaroid.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button>
     <div class="work-label"><div><h3>Michael Jackson</h3><p>Performance Marketing / AI Imagery</p></div><span class="eyebrow">2026</span></div>
   </article><article class="work-item ">
-    <button type="button" class="media" data-project="white" data-preview="white" aria-haspopup="dialog" aria-label="View White Chicks"><img src="./media/white.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+    <button type="button" class="media" data-project="white" data-preview="white" aria-haspopup="dialog" aria-label="Watch full video: White Chicks"><img src="./media/white.webp" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button>
     <div class="work-label"><div><h3>White Chicks</h3><p>Performance Marketing / AI Video</p></div><span class="eyebrow">2026</span></div>
   </article></div>
     </section>
@@ -80,7 +89,7 @@
         <p>A promotional explainer that uses multi-angle studio footage, supporting visuals, interface demonstrations, dynamic captions and branded graphics to show how LeadBurn works.</p>
         
       </div>
-      <figure><button type="button" class="media" data-project="lead" data-preview="lead" aria-haspopup="dialog" aria-label="View LeadBurn — Product Explainer"><img src="./media/lead.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button><figcaption>LeadBurn — Product Explainer</figcaption></figure>
+      <figure><button type="button" class="media" data-project="lead" data-preview="lead" aria-haspopup="dialog" aria-label="Watch full video: LeadBurn — Product Explainer"><img src="./media/lead.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button><figcaption>LeadBurn — Product Explainer</figcaption></figure>
     </div>
   </section>
     <section class="section wrap" id="experience" aria-labelledby="experience-title">
@@ -89,7 +98,7 @@
         <div><p class="eyebrow">Aug 2023 – Aug 2026 / Remote</p><h3>Glam AI</h3><p class="feature-meta">Content Creator</p></div>
         <div><p>I produced AI-powered advertising for a global mobile app and developed reusable generation workflows and filters for the product itself. I worked with the product, user acquisition and computer vision teams, using feedback and performance insights to refine creatives.</p><p>For my latest work at Glam AI I used GPT Image 2 and Nano Banana 2 for images, Kling and Seedance for video, and wrote my own prompts with support from ChatGPT. Adobe Premiere Pro was my main editing tool.</p></div>
       </div>
-      <div class="skills"><div><h3>Generative AI</h3><ul><li>AI image generation</li><li>AI video generation</li><li>Prompt engineering</li><li>Generative workflow development</li><li>Character consistency</li><li>Visual style development</li><li>AI asset production</li></ul></div><div><h3>Creative Production</h3><ul><li>Performance marketing creatives</li><li>Creative concept development</li><li>Trend research &amp; adaptation</li><li>Product demonstrations</li><li>Video editing</li><li>Visual storytelling</li><li>Graphic composition</li></ul></div><div><h3>Tools & Models</h3><ul><li>Adobe Premiere Pro</li><li>Adobe Photoshop</li><li>ComfyUI</li><li>GPT Image 2</li><li>Nano Banana 2</li><li>Kling</li><li>Seedance</li><li>ChatGPT</li><li>Figma</li><li>DaVinci Resolve</li><li>CapCut</li><li>Final Cut Pro</li></ul></div></div>
+      <div class="skills"><div><h3>Generative AI</h3><ul><li>AI image generation</li><li>AI video generation</li><li>Prompt engineering</li><li>Generative workflow development</li><li>Character consistency</li><li>Visual style development</li><li>AI asset production</li></ul></div><div><h3>Creative Production</h3><ul><li>Performance marketing creatives</li><li>Creative concept development</li><li>Trend research &amp; adaptation</li><li>Product demonstrations</li><li>Video editing</li><li>Visual storytelling</li><li>Graphic composition</li></ul></div><div><h3>Tools &amp; Models</h3><ul><li>Adobe Premiere Pro</li><li>Adobe Photoshop</li><li>ComfyUI</li><li>GPT Image 2</li><li>Nano Banana 2</li><li>Kling</li><li>Seedance</li><li>ChatGPT</li><li>Figma</li><li>DaVinci Resolve</li><li>CapCut</li><li>Final Cut Pro</li></ul></div></div>
     </section>
     <section class="section wrap education" id="education" aria-labelledby="education-title">
     <div class="feature-layout">
@@ -100,7 +109,7 @@
         <p>A guided educational project for Kaino School’s Video Editing 2.0 course, exploring cinematic editing, visual storytelling, layered compositions and creative transitions.</p>
         
       </div>
-      <figure><button type="button" class="media" data-project="crisis" data-preview="crisis" aria-haspopup="dialog" aria-label="View Crisis (危機)"><img src="./media/crisis.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button><figcaption>Crisis (危機)</figcaption></figure>
+      <figure><button type="button" class="media" data-project="crisis" data-preview="crisis" aria-haspopup="dialog" aria-label="Watch full video: Crisis (危機)"><img src="./media/crisis.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button><figcaption>Crisis (危機)</figcaption></figure>
     </div>
   </section>
     <section class="section wrap passion" id="passion" aria-labelledby="passion-title">
@@ -112,17 +121,16 @@
         <p>I help bring games to Russian-speaking audiences through fan translations, visual asset adaptation, typography, technical localization and promotional content.</p>
         <p class="stats">45K YouTube views · 1.3K likes</p><div class="text-links"><a href="https://boosty.to/rtlc" target="_blank" rel="noopener noreferrer">RTLC TEAM on Boosty</a><a href="https://youtu.be/vaqCxjQRmGA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
       </div>
-      <figure><button type="button" class="media" data-project="endacopia" data-preview="endacopia" aria-haspopup="dialog" aria-label="View Endacopia — Russian Localization Trailer"><img src="./media/endacopia.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button><figcaption>Endacopia — Russian Localization Trailer</figcaption></figure>
+      <figure><button type="button" class="media" data-project="endacopia" data-preview="endacopia" aria-haspopup="dialog" aria-label="Watch full video: Endacopia — Russian Localization Trailer"><img src="./media/endacopia.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button><figcaption>Endacopia — Russian Localization Trailer</figcaption></figure>
     </div>
   </section>
     <section class="section wrap" id="about" aria-labelledby="about-title">
       <div class="about-layout">
         <div><p class="eyebrow section-label">About / Kaliningrad, Russia</p><h2 id="about-title">Hi, I’m Dmitriy<span>.</span></h2></div>
         <div>
-          <p>I’m a generative AI creative specialist and video editor. I like taking an idea or a visual trend all the way through to the final edit, and building a workflow that lets other people try it for themselves.</p>
-          <p>Outside work, I spend a lot of time with games, localization, and visual culture. I’m open to remote roles and collaborations with creative teams, AI startups, and digital product companies.</p>
+          <p>I’m a generative AI creative specialist and video editor. I like taking an idea or a visual trend all the way through to the final edit, and building a workflow that lets other people try it for themselves.</p><p>Outside work, I spend a lot of time with games, localization, and visual culture. I’m open to remote roles and collaborations with creative teams, AI startups, and digital product companies.</p>
           <details class="easter"><summary>Not everything is an ad.</summary>
-            <div class="easter-inner"><button type="button" class="media" data-project="aesthetic" data-preview="aesthetic" aria-haspopup="dialog" aria-label="View My Aesthetic"><img src="./media/aesthetic.webp" width="768" height="576" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button><div><h3>My Aesthetic</h3><p>A personal montage of video games, cinema, anime and other images that shape my visual taste.</p><p class="stats">138K TikTok views · 22.4K likes</p><a href="https://www.tiktok.com/@dima_looper/video/7421929677859671328" target="_blank" rel="noopener noreferrer">Watch on TikTok</a></div></div>
+            <div class="easter-inner"><button type="button" class="media" data-project="aesthetic" data-preview="aesthetic" aria-haspopup="dialog" aria-label="Watch full video: My Aesthetic"><img src="./media/aesthetic.webp" width="768" height="576" alt="" loading="lazy" decoding="async"><span class="media-fallback" hidden>Preview unavailable</span><span class="watch" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Watch full video</span></span></button><div><h3>My Aesthetic</h3><p>A personal montage of video games, cinema, anime and other images that shape my visual taste.</p><p class="stats">138K TikTok views · 22.4K likes</p><a href="https://www.tiktok.com/@dima_looper/video/7421929677859671328" target="_blank" rel="noopener noreferrer">Watch on TikTok</a></div></div>
           </details>
         </div>
       </div>
@@ -131,8 +139,11 @@
       <div class="wrap">
         <p class="eyebrow section-label">Contact / Available for remote opportunities</p>
         <h2 id="contact-title">Let’s make<br>something<span>.</span></h2>
-        <a class="email" href="mailto:dimalooper2004@gmail.com">dimalooper2004@gmail.com</a>
-        <div class="actions"><a class="button primary" href="mailto:dimalooper2004@gmail.com">Send an email</a><button type="button" class="button outline" id="copy-email">Copy email address</button>
+        <div class="contact-addresses">
+          <a href="https://t.me/DimaLooper" target="_blank" rel="noopener noreferrer" class="contact-telegram"><svg class="telegram-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M21.7 3.3 2.4 10.7c-1.3.5-1.2 1.2-.2 1.5l4.9 1.5L18.6 6.5c.5-.3.9-.1.5.3l-9.3 8.4-.4 4.9c.6 0 .9-.3 1.2-.6l2.4-2.3 5 3.7c.9.5 1.5.2 1.7-.9l3.2-15.1c.3-1.4-.5-2-1.2-1.6Z"/></svg>@DimaLooper</a>
+          <a class="email" href="mailto:dimalooper2004@gmail.com">dimalooper2004@gmail.com</a>
+        </div>
+        <div class="actions"><a href="https://t.me/DimaLooper" target="_blank" rel="noopener noreferrer" class="button primary"><svg class="telegram-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M21.7 3.3 2.4 10.7c-1.3.5-1.2 1.2-.2 1.5l4.9 1.5L18.6 6.5c.5-.3.9-.1.5.3l-9.3 8.4-.4 4.9c.6 0 .9-.3 1.2-.6l2.4-2.3 5 3.7c.9.5 1.5.2 1.7-.9l3.2-15.1c.3-1.4-.5-2-1.2-1.6Z"/></svg>Message on Telegram</a><a class="button outline" href="mailto:dimalooper2004@gmail.com">Send an email</a><button type="button" class="button outline" id="copy-email">Copy email address</button>
           <span class="copy-status" role="status"></span>
         </div>
       </div>
